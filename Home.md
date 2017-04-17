@@ -1,4 +1,1 @@
- 
-
-
-                                                    No bullshit
+No bullshit
